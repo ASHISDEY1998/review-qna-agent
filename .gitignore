@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.env
+
+# ChromaDB database
+chroma_langchain_db/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
